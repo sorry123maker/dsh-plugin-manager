@@ -1,5 +1,5 @@
 {
-  "name": "@zhuyhsai7n/dsh-plugin-manager",
+  "name": "@zhuyh-sai7n/dsh-plugin-manager",
   "version": "1.0.0",
   "description": "三方插件管理：在 Web 设置里管理第三方插件的启用/禁用、启用方案保存与切换、以及添加插件。",
   "type": "module",
