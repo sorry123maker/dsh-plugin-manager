@@ -1,0 +1,40 @@
+{
+  "name": "dsh-plugin-manager",
+  "version": "1.0.0",
+  "description": "三方插件管理：在 Web 设置里管理第三方插件的启用/禁用、启用方案保存与切换、以及添加插件。",
+  "type": "module",
+  "main": "src/index.js",
+  "keywords": [
+    "dsh",
+    "deepseek-harness",
+    "cordis",
+    "plugin",
+    "manager",
+    "web"
+  ],
+  "author": {
+    "name": "dsh-workspace"
+  },
+  "exports": {
+    ".": "./src/index.js",
+    "./client": "./src/client.js",
+    "./cordis.patch.yml": "./cordis.patch.yml",
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "src",
+    "cordis.patch.yml"
+  ],
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "inject": [
+        "@deepseek-ai/dsh-client-ui-settings"
+      ],
+      "platform": "web"
+    }
+  },
+  "license": "MIT"
+}

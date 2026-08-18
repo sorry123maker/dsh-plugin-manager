@@ -1,0 +1,7 @@
+- insert:
+    - id: plugin-manager
+      name: dsh-plugin-manager
+      inject:
+        - webServer
+        - subprocess
+        - loader
