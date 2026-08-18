@@ -1,6 +1,6 @@
 - insert:
     - id: plugin-manager
-      name: dsh-plugin-manager
+      name: '@zhuyh-sai7n/dsh-plugin-manager'
       inject:
         - webServer
         - subprocess

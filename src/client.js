@@ -1,5 +1,5 @@
 window.__ModuleLoader__.load({
-	id: "dsh-plugin-manager",
+	id: "@zhuyh-sai7n/dsh-plugin-manager",
 	factory: (require) => {
 		var module = { exports: {} };
 		var exports = module.exports;
@@ -7,10 +7,10 @@ window.__ModuleLoader__.load({
 		let react = require("react");
 
 		const css = ".pm-root{max-width:760px;color:var(--dsw-alias-label-primary);display:flex;flex-direction:column;gap:14px}.pm-title{margin:0;font-size:18px;font-weight:600}.pm-sub{margin:0;font-size:14px;font-weight:600}.pm-hint{color:var(--dsw-alias-label-tertiary);margin:0;font-size:12px;line-height:1.5}.pm-list{margin:0;padding:0;list-style:none;display:flex;flex-direction:column;gap:8px}.pm-row{display:flex;align-items:center;justify-content:space-between;gap:12px;border:1px solid var(--dsw-alias-border-l2);background:var(--dsw-alias-bg-layer-3);border-radius:10px;padding:10px 14px}.pm-rowmain{display:flex;align-items:center;gap:10px;min-width:0}.pm-name{font-size:14px;font-weight:500;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}.pm-status{font-size:11px;font-weight:500;border-radius:999px;padding:1px 8px;white-space:nowrap}.pm-on{background:var(--dsw-alias-bg-module-platform);color:var(--dsw-alias-label-secondary)}.pm-off{background:rgba(128,128,128,.15);color:var(--dsw-alias-label-tertiary)}.pm-actions{display:flex;align-items:center;gap:12px}.pm-block{display:flex;flex-direction:column;gap:10px;border-top:1px solid var(--dsw-alias-border-l2);padding-top:14px}.pm-inline{display:flex;gap:8px}.pm-input{flex:1;border:1px solid var(--dsw-alias-border-l2);background:var(--dsw-alias-bg-layer-3);height:34px;font:inherit;color:var(--dsw-alias-label-primary);border-radius:8px;padding:0 12px;font-size:13px}.pm-input:focus-visible{border-color:var(--dsw-alias-brand-primary);outline:none}.pm-btn{appearance:none;font:inherit;cursor:pointer;border:1px solid var(--dsw-alias-border-l2);color:var(--dsw-alias-label-secondary);background:transparent;border-radius:8px;padding:6px 14px;font-size:13px;line-height:1.5}.pm-btn:disabled{opacity:.5;cursor:default}.pm-btn-primary{background:var(--dsw-alias-brand-primary);border-color:transparent;color:#fff}.pm-msg{font-size:12px;line-height:1.5}.pm-msg-error{color:var(--dsw-alias-label-error)}.pm-msg-info{color:var(--dsw-alias-label-secondary)}.pm-switch{position:relative;display:inline-block;width:40px;height:22px;flex:none}.pm-switch input{position:absolute;opacity:0;width:0;height:0}.pm-track{position:absolute;inset:0;background:var(--dsw-alias-border-l2);border-radius:999px;transition:background .16s;cursor:pointer}.pm-track:before{content:\"\";position:absolute;left:3px;top:3px;width:16px;height:16px;background:#fff;border-radius:50%;transition:transform .16s}.pm-switch input:checked+.pm-track{background:var(--dsw-alias-brand-primary)}.pm-switch input:checked+.pm-track:before{transform:translateX(18px)}.pm-switch input:focus-visible+.pm-track{outline:2px solid var(--dsw-alias-brand-primary);outline-offset:2px}.pm-ghost{color:var(--dsw-alias-label-tertiary);font-size:11px}";
-		const tagId = "dsh-plugin-manager/manager.css";
+		const tagId = "@zhuyh-sai7n/dsh-plugin-manager/manager.css";
 		if (typeof document !== "undefined" && document.querySelector("style[data-plugin-css=" + JSON.stringify(tagId) + "]") === null) {
 			const tag = document.createElement("style");
-			tag.dataset.plugin = "dsh-plugin-manager";
+			tag.dataset.plugin = "@zhuyh-sai7n/dsh-plugin-manager";
 			tag.dataset.pluginCss = tagId;
 			tag.textContent = css;
 			document.head.appendChild(tag);

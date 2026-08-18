@@ -27,8 +27,8 @@ export const name = 'plugin-manager'
 
 /** 内置 bundle 前缀；其余视为第三方。 */
 const INBOX_PREFIX = '@deepseek-ai/'
-/** 本包名，避免把自己列进可关闭清单。 */
-const MANAGER_PACKAGE = 'dsh-plugin-manager'
+/** 本包名（发布名），用作自我排除的兜底；运行时优先用 ctx.fiber.entry.options.name。 */
+const MANAGER_PACKAGE = '@zhuyh-sai7n/dsh-plugin-manager'
 /** 路由前缀。 */
 const ROUTE_PREFIX = '/plugin-manager'
 
@@ -162,10 +162,11 @@ function rowIdsFor(ctx, packageName) {
 
 /** 第三方插件列表（含启停状态）。 */
 function listPlugins(ctx) {
+  const selfName = ctx.fiber?.entry?.options?.name ?? MANAGER_PACKAGE
   const bundles = readBundles(ctx)
   const disabledIds = readDisabledIds(ctx)
   return bundles
-    .filter((p) => !p.startsWith(INBOX_PREFIX) && p !== MANAGER_PACKAGE)
+    .filter((p) => !p.startsWith(INBOX_PREFIX) && p !== selfName)
     .map((pkg) => {
       const ids = rowIdsFor(ctx, pkg)
       const enabled = ids.length === 0 ? true : ids.every((id) => !disabledIds.has(id))
